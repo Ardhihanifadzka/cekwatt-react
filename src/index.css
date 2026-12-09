@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+body { @apply bg-paper font-sans text-ink antialiased; }
+:focus-visible { outline: 2px solid #2563EB; outline-offset: 2px; }
+.card { @apply border border-line bg-white; }
+.field { @apply mt-1 w-full border border-line bg-white px-2 py-1.5 font-mono text-sm text-ink; }
