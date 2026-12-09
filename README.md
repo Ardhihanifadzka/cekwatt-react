@@ -7,11 +7,12 @@
 
 ## Konsep & Manfaat Sains/Sosial (IPAS)
 
-Aplikasi ini membantu memantau penggunaan daya listrik (Watt/kWh) dan memperkirakan biaya listrik bulanan di berbagai ruangan (seperti ruang kelas atau kamar). Dari sisi sains dan sosial, alat ini memudahkan pengguna mengenali pemborosan energi listrik serta mendorong kebiasaan hemat daya dalam kehidupan sehari-hari.
+Aplikasi ini membantu memantau penggunaan daya listrik (Watt/kWh) dan memperkirakan biaya listrik bulanan, serta melihat estimasi emisi CO₂ di berbagai ruangan (seperti ruang kelas atau kamar). Dari sisi sains dan sosial, alat ini memudahkan pengguna mengenali pemborosan energi listrik serta mendorong kebiasaan hemat daya dalam kehidupan sehari-hari.
 
 ## Fitur Utama
 
 - **Ringkasan Konsumsi & Biaya:** Menampilkan total konsumsi listrik (kWh) dan estimasi biaya bulanan.
+- **Perhitungan Emisi CO₂:** Menampilkan estimasi emisi CO₂ serta CO₂ dari pemborosan berdasarkan penggunaan listrik
 - **Manajemen Ruangan:** Menambah dan mengelola daftar ruangan (misalnya ruang kelas).
 - **Manajemen Perangkat:** Menambahkan perangkat listrik beserta daya (Watt), jumlah, dan jam aktif.
 - **Pengaturan Tarif per kWh:** Menyesuaikan tarif listrik (Rp) sesuai kebutuhan perhitungan.
